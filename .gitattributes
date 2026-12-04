@@ -1,0 +1,4 @@
+.github/workflows/*.lock.yml text eol=lf linguist-generated=true
+.github/workflows/*.md text eol=lf
+.github/agents/*.agent.md text eol=lf
+.github/aw/*.json text eol=lf
