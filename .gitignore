@@ -1,0 +1,10 @@
+backend/.env
+.env
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+validation/runs/
+frontend/playwright-report/
+frontend/test-results/
